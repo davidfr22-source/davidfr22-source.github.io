@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign dir = page.url %}
+<h1>{{ page.title }}</h1>
+{% if page.tagline %}<p class="muted">{{ page.tagline }}</p>{% endif %}
+{% if page.app_store_url %}<p><a class="button" href="{{ page.app_store_url }}">Download on the App Store</a></p>{% endif %}
+{{ content }}
+<p class="links">
+  <a href="{{ dir | append: 'support/' | relative_url }}">Support</a>
+  <a href="{{ dir | append: 'privacy/' | relative_url }}">Privacy Policy</a>
+</p>

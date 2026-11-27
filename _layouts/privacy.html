@@ -1,0 +1,58 @@
+---
+layout: default
+---
+{% assign app = page.app %}
+{% assign appdir = page.url | remove: 'privacy/' %}
+<h1>{{ app }} Privacy Policy</h1>
+<p class="muted">Effective {{ page.effective_date | date: "%B %-d, %Y" }}</p>
+
+<h2>The short version</h2>
+{% if page.collects_data %}
+<p>{{ app }} collects only the limited information described below, and only to make the app work. It has no ads and doesn't track you.</p>
+{% else %}
+<p>{{ app }} does not collect any personal information. There are no accounts, no ads, no analytics, and no tracking. The developer can't see anything you put in the app.</p>
+{% endif %}
+
+<h2>Where your information is stored</h2>
+{% if page.storage == "icloud" %}
+<p>What you enter in {{ app }} is stored on your device and synced to your own private iCloud account using Apple's iCloud (CloudKit). The developer can't see it. Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a> covers how iCloud handles it.</p>
+{% else %}
+<p>Everything you enter in {{ app }} stays on your device. It isn't sent to the developer or anyone else.</p>
+{% endif %}
+{% if page.sharing %}
+<p>If you choose to share with someone, the items you share can be seen and edited by the people you invite, through iCloud. You can stop sharing at any time.</p>
+{% endif %}
+
+{% if page.permissions and page.permissions.size > 0 %}
+<h2>Permissions</h2>
+<p>{{ app }} may ask for these permissions. You can say no or change your mind any time in the iPhone Settings app.</p>
+<ul>
+{% for p in page.permissions %}  <li><strong>{{ p.name }}:</strong> {{ p.why }}</li>
+{% endfor %}</ul>
+{% endif %}
+
+<h2>Other services</h2>
+{% if page.third_parties and page.third_parties.size > 0 %}
+<p>To work, {{ app }} connects to these services:</p>
+<ul>
+{% for t in page.third_parties %}  <li><strong>{{ t.name }}</strong>: {{ t.purpose }}{% if t.policy %} (<a href="{{ t.policy }}">their privacy policy</a>){% endif %}</li>
+{% endfor %}</ul>
+<p>{{ app }} doesn't use advertising or analytics services.</p>
+{% else %}
+<p>{{ app }} doesn't connect to any outside services and doesn't contain advertising, analytics or tracking code.</p>
+{% endif %}
+
+{{ content }}
+
+<h2>Children</h2>
+<p>{{ app }} isn't directed at children under 13{% unless page.collects_data %}, and it doesn't collect personal information from anyone{% endunless %}.</p>
+
+<h2>Deleting your information</h2>
+<p>Deleting {{ app }} from your device removes its data from that device.{% if page.storage == "icloud" %} To remove synced data from iCloud, open Settings, tap your name, then iCloud &rarr; Manage Storage, and delete {{ app }}'s data.{% endif %}</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions? Email <a href="mailto:{{ site.support_email }}?subject={{ app | uri_escape }}%20privacy">{{ site.support_email }}</a>.</p>
+<p><a href="{{ appdir | relative_url }}">&larr; {{ app }}</a></p>

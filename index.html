@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<h1>{{ site.title }}</h1>
+<p class="muted">Simple iPhone apps by {{ site.developer }}.</p>
+{% assign apps = site.pages | where: "layout", "app" | sort: "title" %}
+{% for a in apps %}
+<div class="card">
+  <a class="title" href="{{ a.url | relative_url }}">{{ a.title }}</a>
+  {% if a.tagline %}<div class="muted">{{ a.tagline }}</div>{% endif %}
+  <div class="links"><a href="{{ a.url | append: 'support/' | relative_url }}">Support</a><a href="{{ a.url | append: 'privacy/' | relative_url }}">Privacy</a></div>
+</div>
+{% endfor %}

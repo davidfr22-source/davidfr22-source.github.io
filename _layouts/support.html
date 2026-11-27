@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign app = page.app %}
+{% assign appdir = page.url | remove: 'support/' %}
+<h1>{{ app }} Support</h1>
+<p>Need help, found a bug, or have an idea? Email and you'll get a reply, usually within a couple of days.</p>
+<p><a class="button" href="mailto:{{ site.support_email }}?subject={{ app | uri_escape }}%20support">Email support</a></p>
+<p class="muted">It helps to include your iPhone model, iOS version, and what you were doing when the problem happened.</p>
+
+{% if page.faq and page.faq.size > 0 %}
+<h2>Common questions</h2>
+{% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+{% endfor %}
+{% endif %}
+
+{{ content }}
+
+<p class="links"><a href="{{ appdir | relative_url }}">&larr; {{ app }}</a> <a href="{{ appdir | append: 'privacy/' | relative_url }}">Privacy Policy</a></p>

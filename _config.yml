@@ -1,0 +1,7 @@
+# Site settings. Change these once; every app page uses them.
+title: Hof's Apps
+developer: David Frauenhofer
+support_email: davidfr22@yahoo.com
+permalink: pretty
+exclude:
+  - README.md
