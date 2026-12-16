@@ -16,6 +16,8 @@ layout: default
 <h2>Where your information is stored</h2>
 {% if page.storage == "icloud" %}
 <p>What you enter in {{ app }} is stored on your device and synced to your own private iCloud account using Apple's iCloud (CloudKit). The developer can't see it. Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a> covers how iCloud handles it.</p>
+{% elsif page.storage == "device_optional_services" %}
+<p>What you enter in {{ app }} is stored on your device, and in your device's own backup if you use one. Copies go elsewhere only if you turn on one of the optional services listed below.</p>
 {% else %}
 <p>Everything you enter in {{ app }} stays on your device. It isn't sent to the developer or anyone else.</p>
 {% endif %}
