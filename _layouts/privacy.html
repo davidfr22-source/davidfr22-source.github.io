@@ -50,7 +50,7 @@ layout: default
 <p>{{ app }} isn't directed at children under 13{% unless page.collects_data %}, and it doesn't collect personal information from anyone{% endunless %}.</p>
 
 <h2>Deleting your information</h2>
-<p>Deleting {{ app }} from your device removes its data from that device.{% if page.storage == "icloud" %} To remove synced data from iCloud, open Settings, tap your name, then iCloud &rarr; Manage Storage, and delete {{ app }}'s data.{% endif %}</p>
+<p>Deleting {{ app }} from your device removes its data from that device{% if page.deletion_note %}, with one exception. {{ page.deletion_note }}{% else %}.{% endif %}{% if page.storage == "icloud" %} To remove synced data from iCloud, open Settings, tap your name, then iCloud &rarr; Manage Storage, and delete {{ app }}'s data.{% endif %}</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>

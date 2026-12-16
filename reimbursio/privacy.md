@@ -5,6 +5,7 @@ effective_date: 2026-12-16
 storage: device_optional_services
 sharing: false
 collects_data: true
+deletion_note: Your iPhone may keep your saved Google sign-in and Claude API key after the app is gone. To remove them, sign out of Google and remove the Claude key in Reimbursio's Settings before you delete the app.
 permissions:
   - name: Camera
     why: to scan your medical receipts. You can choose photos or files instead.
