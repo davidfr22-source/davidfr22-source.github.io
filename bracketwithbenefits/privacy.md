@@ -1,0 +1,42 @@
+---
+layout: default
+title: Bracket with Benefits Privacy Policy
+---
+# Bracket with Benefits Privacy Policy
+
+Effective December 19, 2026
+
+{{ site.developer }} provides Bracket with Benefits. You can explore sample pools without signing in. When you create or join a live pool, the app stores your entries online so your group can play together.
+
+## Accounts and pools
+
+Sign in with Apple provides an account identifier and, if you share it, your name. The app uses Google Firebase Authentication to sign you in. It stores your profile, pool memberships, display name, nickname, picks, tiebreakers and submission times in Cloud Firestore. It also stores pool settings, join codes, results and trophy records. Firebase Cloud Functions handles tasks such as joining pools, tournament updates and sending reminders. Your phone caches data for faster access.
+
+Pool members can see names, nicknames and submission status. They can see one another’s picks once the pool locks. A person managing a paper entry can see its picks before lock. Commissioners can enter names and picks for others, so ask permission before adding someone. Share your join code only with people you want in your pool.
+
+## Camera and photos
+
+If you scan a paper bracket or select an image, the app reads it on your iPhone using Apple Vision. The scanner processes the image locally. When you save an entry in a live pool, the entry details and picks go to Firebase. The scanner does not upload the original image.
+
+## Notifications and network requests
+
+The app uses Firebase Cloud Messaging and Apple Push Notification service for reminders and updates. Firebase can generate an installation identifier even if you have not enabled alerts. The app stores notification preferences and delivery identifiers with your profile. You can change your preferences in Account or turn off alerts in iPhone Settings.
+
+The demo uses fictional players and keeps changes in memory. Even in the demo, Firebase may initialize and the app may download team logos from ESPN’s image servers. Network services receive technical information such as your IP address when your device connects. See [Google’s Firebase privacy information](https://firebase.google.com/support/privacy) and [Apple’s privacy policy](https://www.apple.com/legal/privacy/).
+
+## Retention and account deletion
+
+The app keeps account information while your account is active and pool records for standings and tournament history. Removing the app from your phone does not delete your online account.
+
+To delete your account, open **Contests**, tap the **Account** icon, choose **Delete my account** and confirm.
+
+* The app requests deletion of your sign-in account and profile, including saved notification settings. It removes your membership and personal entries from unlocked pools.
+* In locked pools, brackets and internal identifiers remain so the standings still work. Your member name changes to “Former player” and your nickname is cleared.
+* If you are the commissioner, another member takes over. If you are the only member, the pool is deleted.
+* Historical trophy records may still contain names and results. Other people may also have saved copies of information you shared. Contact us about a name that remains in a trophy record.
+
+## Contact
+
+For privacy questions, corrections or deletion requests, email [{{ site.support_email }}](mailto:{{ site.support_email }}?subject=Bracket%20with%20Benefits%20privacy). Include only the details needed to identify the issue. Never send a password or sign-in code.
+
+[Bracket with Benefits](../) · [Support](../support/)
