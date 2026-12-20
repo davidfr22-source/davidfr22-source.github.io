@@ -22,7 +22,11 @@ If you scan a paper bracket or select an image, the app reads it on your iPhone 
 
 The app uses Firebase Cloud Messaging and Apple Push Notification service for reminders and updates. Firebase can generate an installation identifier even if you have not enabled alerts. The app stores notification preferences and delivery identifiers with your profile. You can change your preferences in Account or turn off alerts in iPhone Settings.
 
-The demo uses fictional players and keeps changes in memory. Even in the demo, Firebase may initialize and the app may download team logos from ESPN’s image servers. Network services receive technical information such as your IP address when your device connects. See [Google’s Firebase privacy information](https://firebase.google.com/support/privacy) and [Apple’s privacy policy](https://www.apple.com/legal/privacy/).
+Starting with version 1.0 build 10, the app draws team badges on your device using school colors and abbreviations. Displaying a badge does not send a request to an external image service.
+
+The demo uses fictional players and keeps changes in memory. Firebase may still initialize when you use the demo. For live pools, our servers request tournament schedules and scores from sports data providers. Those requests use tournament years and game dates and do not include your name, picks or account ID.
+
+Services your device connects to may receive technical information such as your IP address. Firebase also processes diagnostic information about its software to support reliability and analytics. See [Google’s Firebase privacy information](https://firebase.google.com/support/privacy) and [Apple’s privacy policy](https://www.apple.com/legal/privacy/).
 
 ## Retention and account deletion
 
