@@ -4,7 +4,7 @@ title: Bracket with Benefits Privacy Policy
 ---
 # Bracket with Benefits Privacy Policy
 
-Effective December 19, 2026
+Effective December 25, 2026
 
 {{ site.developer }} provides Bracket with Benefits. You can explore sample pools without signing in. When you create or join a live pool, the app stores your entries online so your group can play together.
 
@@ -13,6 +13,12 @@ Effective December 19, 2026
 Sign in with Apple provides an account identifier and, if you share it, your name. The app uses Google Firebase Authentication to sign you in. It stores your profile, pool memberships, display name, nickname, picks, tiebreakers and submission times in Cloud Firestore. It also stores pool settings, join codes, results and trophy records. Firebase Cloud Functions handles tasks such as joining pools, tournament updates and sending reminders. Your phone caches data for faster access.
 
 Pool members can see names, nicknames and submission status. They can see one another’s picks once the pool locks. A person managing a paper entry can see its picks before lock. Commissioners can enter names and picks for others, so ask permission before adding someone. Share your join code only with people you want in your pool.
+
+## Reports and blocking
+
+If you report a player, contest, paper bracket or trophy record, we store your account ID, the account ID of the person responsible for it, the reason, anything you add, and a copy of the reported text. We use this to review the report. If you block someone, we store their account ID and name with your profile until you unblock them or delete your account. If a commissioner removes you from a contest, the contest keeps your account ID so you can’t rejoin.
+
+Deleting your account also deletes your Trophy Room. Reports may be kept after an account is deleted.
 
 ## Camera and photos
 
@@ -37,7 +43,7 @@ To delete your account, open **Contests**, tap the **Account** icon, choose **De
 * The app requests deletion of your sign-in account and profile, including saved notification settings. It removes your membership and personal entries from unlocked pools.
 * In locked pools, brackets and internal identifiers remain so the standings still work. Your member name changes to “Former player” and your nickname is cleared.
 * If you are the commissioner, another member takes over. If you are the only member, the pool is deleted.
-* Historical trophy records may still contain names and results. Other people may also have saved copies of information you shared. Contact us about a name that remains in a trophy record.
+* Your Trophy Room is deleted. Trophy records in other people’s Trophy Rooms may still contain names and results. Other people may also have saved copies of information you shared. Contact us about a name that remains in a trophy record.
 
 ## Contact
 
